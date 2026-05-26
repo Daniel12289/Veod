@@ -1,0 +1,27 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "standalone",
+  "name": "veod tune",
+  "orientation": "any",
+  "scope": "https://veod.netlify.app/",
+  "short_name": "veod tune",
+  "start_url": "/https://veod.netlify.app/",
+  "theme_color": "#0f172a",
+  "id": "veod",
+  "description": "An amazing callertune app for calling either by Audio or voice for free",
+  "lang": "en",
+  "categories": [
+    "business",
+    "education",
+    "entertainment",
+    "finance",
+    "health",
+    "medical",
+    "personalization",
+    "productivity",
+    "security",
+    "social",
+    "utilities"
+  ]
+}
